@@ -1,0 +1,10 @@
+body {
+    background-color: rgb(26, 255, 0);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1 {
+    color: rgb(24, 49, 129);
+    font-size: 36px;
+    margin-top: 50px;
+}
